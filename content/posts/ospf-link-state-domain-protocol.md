@@ -208,4 +208,4 @@ These are 8 router states applied during the adjacency process. When the router 
 
 So, DOWN is the initial state in the OSPF adjacency process. In this initial state router periodically sends multicast hello packets to IP address 244.0.0.5.
 
-When Router 1 sends the hello packet to Router 2, and has not receiving any replay message yet, the OSPF neighbour table is emply with record. So inside the neighbour field we can see the empty space. 
+When Router 1 sends the hello packet to Router 2 and has not yet received a reply, the OSPF neighbour table is empty. So, inside the OSPF neighbour table, we see an empty neighbour field; there is an empty space. 
