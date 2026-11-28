@@ -204,4 +204,6 @@ We can also recognise some adjacency states during OSPF communication. Routers t
 
 ![](/images/ospf-five-routers/adjacency-steps.png)Picture 5 - Adjacency process steps
 
-These are 8 router states applied during the adjacency process. When the router first sends the hello packet, its state is DOWN. 
+These are 8 router states applied during the adjacency process. When the router first sends the hello packet, its state is DOWN. This state is not visible in the OSPF neighbour table.  
+
+So, DOWN is the first initial state in the OSPF adjacency process. 
