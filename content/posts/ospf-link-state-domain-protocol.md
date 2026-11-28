@@ -143,13 +143,13 @@ If Area 30 were a normal-type area, it would have 320 routes in the database. Th
 
 ![Area types](/images/ospf-five-routers/area-type.png)Picture 2 - Area types (simplified example)
 
-Let's think in this way. If Area 20 were a Stub area, it could not distribute 10 routes from the EIGRP protocol area. But if Area 20 were a normal area, it would own 330 routes in the database. Therefore, OSPF utilises NSSA (Not So Stub Area), which is a mix of normal and stub areas. So, NSSA still does not allow redistribution, except within the area it sits in. That means Area 20 redistributes 10 routes from the EIGRP protocol area but will not allow redistributing 120 routes from the RIP protocol area. This is the next optimisation for a stub area of the OSPF protocol. 
+Let's think in this way. If Area 20 were a Stub area, it could not distribute 10 routes from the EIGRP protocol area. But if Area 20 were a normal area, it would own 330 routes in the database. Therefore, OSPF utilises NSSA (Not So Stub Area), which is a mix of normal and stub areas. So, NSSA still does not allow redistribution, except within the area it sits in. That means Area 20 redistributes 10 routes from the EIGRP protocol area but will not allow redistributing 120 routes from the RIP protocol area. This is the next optimisation for a stub area of the OSPF protocol.
 
 ![](/images/ospf-five-routers/area-types-2.png)Picture 3 - Area types with added EIGRP Routing Protocol Area
 
 ## Designated Router, Backup Designated Router and Priorities
 
-There are more items related to hello packets, such as the designated router, backup designated router, and priority. When a router learns a new topology, it automatically wants to spread this information to the rest of the connected routers. However, in some topologies, when routers are connected to a switch, a single router interface can multicast to many routers. Additionally, the spread information can flow in a loop in more complex topologies. Accordingly, OSPF introduces the designated router (DR) and backup designated router (BDR) roles.  
+There are more items related to hello packets, such as the designated router, backup designated router, and priority. When a router learns a new topology, it automatically wants to spread this information to the rest of the connected routers. However, in some topologies, when routers are connected to a switch, a single router interface can multicast to many routers. Additionally, the spread information can flow in a loop in more complex topologies. Accordingly, OSPF introduces the designated router (DR) and backup designated router (BDR) roles.
 
 ![](/images/ospf-five-routers/routers-role.png)Picture 4 - Router distribution and its roles
 
@@ -157,9 +157,9 @@ As shown in the example in Picture 4, Router 6 learned a new topology and wanted
 
 For segments with multi-access links, a designated router is selected. A designated router serves as the central point for all updates on the segment links.
 
-If Router 6 is selected as the designated router, Router 1 sends new topology information to Router 6, which then shares it with the other routers on the multi-access link. 
+If Router 6 is selected as the designated router, Router 1 sends new topology information to Router 6, which then shares it with the other routers on the multi-access link.
 
-On the multi-access link, when a designated router is selected, the backup designated router is selected as well. 
+On the multi-access link, when a designated router is selected, the backup designated router is selected as well.
 
 Here is an important thing to understand. Even when two routers are connected on the single link, they do not know the topology behind them. This means they treat each connection as a multi-access link and process the DB and BDR election.
 
@@ -167,7 +167,7 @@ The priority number determines the selection process. Every router is set with a
 
 ## &#x20;Adjacency Process
 
-There are 6 elements which must match between routers when communicated from the hello packets:
+There are 6 elements which must match between routers when communicating in the hello packets:
 
 * Hello interval
 * Dead interval
@@ -176,4 +176,21 @@ There are 6 elements which must match between routers when communicated from the
 * Network mask
 * Area type
 
-&#x20;
+&#x20;Additionally, there are 3 more elements taking role in the adjacency process, which are part of the hello packets: 
+
+* Designated router
+* Backup Designated router
+* Priority number
+
+In the first article on OSPF, I mentioned that the data is transferred through the OSPF packets. In more detail, I can observe data packets in different states as different message types to build a matching link-state database.
+
+OSPF packets:
+
+* Hello packets
+* &#x20;Link State Update (LSU)
+* Link State Request (LSR)
+* Link State Acknowledgement (LSAck)
+
+We can also recognise some adjacency states during OSPF communication. Routers take a few steps when establishing adjacency.
+
+![](/images/ospf-five-routers/adjacency-steps.png)Picture 5 - Adjacency process steps
