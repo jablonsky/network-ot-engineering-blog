@@ -176,7 +176,7 @@ There are 6 elements which must match between routers when communicating in the 
 * Network mask
 * Area type
 
-&#x20;Additionally, there are 3 more elements taking role in the adjacency process, which are part of the hello packets: 
+&#x20;Additionally, there are 3 more elements taking role in the adjacency process, which are part of the hello packets:
 
 * Designated router
 * Backup Designated router
@@ -198,8 +198,10 @@ We can also recognise some adjacency states during OSPF communication. Routers t
 * Initiation
 * Two-way communication (proof)
 * Execution start
-* Exhange 
+* Exhange
 * Load data
 * Confirming a full state at the end of adjacency
 
 ![](/images/ospf-five-routers/adjacency-steps.png)Picture 5 - Adjacency process steps
+
+These are 8 router states applied during the adjacency process. When the router first sends the hello packet, its state is DOWN. 
