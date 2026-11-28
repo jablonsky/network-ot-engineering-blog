@@ -191,6 +191,15 @@ OSPF packets:
 * Link State Request (LSR)
 * Link State Acknowledgement (LSAck)
 
-We can also recognise some adjacency states during OSPF communication. Routers take a few steps when establishing adjacency.
+We can also recognise some adjacency states during OSPF communication. Routers take a few steps when establishing adjacency:
+
+* Down
+* Attempt
+* Initiation
+* Two-way communication (proof)
+* Execution start
+* Exhange 
+* Load data
+* Confirming a full state at the end of adjacency
 
 ![](/images/ospf-five-routers/adjacency-steps.png)Picture 5 - Adjacency process steps
