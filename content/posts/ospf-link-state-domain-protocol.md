@@ -211,3 +211,5 @@ So, DOWN is the initial state in the OSPF adjacency process. In this initial sta
 When Router 1 sends the hello packet to Router 2 and has not yet received a reply, the OSPF neighbour **table field** is empty. So, the sent packet contains an empty neighbour field. 
 
 ATTEMPT state is rare and visible on non-broadcast multiple access links (NBMA). It occurs when the technology does not support multicast packets. Thus, the link neighbours must be configured with unicast IP addresses for the hello packets. 
+
+![](/images/ospf-five-routers/hello-exchange-packets.png)Picture 6 - Hello packet between two routers with recorded adjacency process
