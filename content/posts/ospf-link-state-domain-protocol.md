@@ -218,4 +218,6 @@ Router 2 does not respond; therefore, Router 1 continuously sends hello packets 
 
 ![](/images/ospf-five-routers/hello-packet-1.resized.JPG#small-medium)Picture 6 - First hello packet with empty neighbour field
 
+At some point, when Router 2 is configured with OSPF and ready to communicate with neighbours, it automatically goes into the DOWN state. 
+
 ![](/images/ospf-five-routers/hello-exchange-packets.png)Picture 7 - Hello packet between two routers with recorded adjacency process
