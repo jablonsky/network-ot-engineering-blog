@@ -212,7 +212,9 @@ When Router 1 sends the hello packet to Router 2 and has not yet received a repl
 
 ATTEMPT state is rare and visible on non-broadcast multiple access links (NBMA). It occurs when the technology does not support multicast packets. Thus, the link neighbours must be configured with unicast IP addresses for the hello packets.
 
-So, the first packets with an empty neighbour field are flooded with the default interval from Router 1 to Router 2.
+So, Router 1 floods the first packets with an empty neighbour field to Router 2 at the default interval.
+
+Router 2 does not respond; therefore, Router 1 continuously sends hello packets with destination IP address 244.0.0.5. 
 
 ![](/images/ospf-five-routers/hello-packet-1.resized.JPG#small-medium)Picture 6 - First hello packet with empty neighbour field
 
