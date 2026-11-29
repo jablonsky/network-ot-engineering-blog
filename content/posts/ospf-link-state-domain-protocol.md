@@ -212,4 +212,6 @@ When Router 1 sends the hello packet to Router 2 and has not yet received a repl
 
 ATTEMPT state is rare and visible on non-broadcast multiple access links (NBMA). It occurs when the technology does not support multicast packets. Thus, the link neighbours must be configured with unicast IP addresses for the hello packets. 
 
-![](/images/ospf-five-routers/hello-exchange-packets.png)Picture 6 - Hello packet between two routers with recorded adjacency process
+![](/images/ospf-five-routers/hello-packet-1.resized.JPG)Picture 6 - First hello packet with empty neighbour field
+
+![](/images/ospf-five-routers/hello-exchange-packets.png)Picture 7 - Hello packet between two routers with recorded adjacency process
