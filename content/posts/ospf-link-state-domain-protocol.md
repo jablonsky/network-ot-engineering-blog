@@ -214,12 +214,14 @@ ATTEMPT state is rare and visible on non-broadcast multiple access links (NBMA).
 
 So, Router 1 floods the first packets with an empty neighbour field to Router 2 at the default interval.
 
-Router 2 does not respond; therefore, Router 1 continuously sends hello packets with destination IP address 244.0.0.5. 
+Router 2 does not respond; therefore, Router 1 continuously sends hello packets with destination IP address 244.0.0.5.
 
 ![](/images/ospf-five-routers/hello-packet-1.resized.JPG#small-medium)Picture 6 - First hello packet with empty neighbour field
 
-At some point, when Router 2 is configured with OSPF and ready to communicate with neighbours, it automatically goes into the DOWN state. 
+At some point, when Router 2 is configured with OSPF and ready to communicate with neighbours, it automatically goes into the DOWN state.
 
-Router 2 initiates in the DOWN state and starts sending hello packets as well. The neighbour field in Router 2's packets is also empty. 
+Router 2 initiates in the DOWN state and starts sending hello packets as well. The neighbour field in Router 2's packets is also empty.
+
+Router 2 has started sending hello packets, and has not received the packets from Router 1 after configuring in OSPF protocol.   
 
 ![](/images/ospf-five-routers/hello-exchange-packets.png)Picture 7 - Hello packet between two routers with recorded adjacency process
