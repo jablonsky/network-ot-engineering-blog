@@ -226,12 +226,12 @@ Router 2 has started sending hello packets and has not received packets from Rou
 
 Now Router 1 has just received a hello packet from Router 2, and recognised there is someone on the link. It revises its state to INIT.
 
-![](/images/ospf-five-routers/hello-packet-2.jpg)Picture 7 - Response from Router 2 with its hello packet
+![](/images/ospf-five-routers/hello-packet-2.jpg#small-medium)Picture 7 - Response from Router 2 with its hello packet
 
 Now Router1, after receiving the hello packet from Router 2, can identify the neighbour-ID value and attach this information to its packets.
 
 Router 2 received the hello packet with its own ID number. It proves to Router 2 that it successfully started communication with Router 1. As a result, Router 2 changes its state from DOWN to 2-WAY.
 
-&#x20;
+&#x20;![](/images/ospf-five-routers/hello-two-way.resized.jpg#small-medium)
 
 ![](/images/ospf-five-routers/hello-exchange-packets.png)Picture 7 - Hello packet between two routers with recorded adjacency process
