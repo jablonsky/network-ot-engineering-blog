@@ -204,16 +204,16 @@ We can also recognise some adjacency states during OSPF communication. Routers t
 
 ![](/images/ospf-five-routers/adjacency-steps.png)Picture 5 - Adjacency process steps
 
-These are 8 router states applied during the adjacency process. When the router first sends the hello packet, its state is DOWN. This state is not visible in the OSPF neighbour table.  
+These are 8 router states applied during the adjacency process. When the router first sends the hello packet, its state is DOWN. This state is not visible in the OSPF neighbour table.
 
 So, DOWN is the initial state in the OSPF adjacency process. In this initial state, the router periodically sends multicast hello packets to IP address 244.0.0.5.
 
-When Router 1 sends the hello packet to Router 2 and has not yet received a reply, the OSPF neighbour **table field** is empty. So, the sent packet contains an empty neighbour field. 
+When Router 1 sends the hello packet to Router 2 and has not yet received a reply, the OSPF neighbour **table field** is empty. So, the sent packet contains an empty neighbour field.
 
-ATTEMPT state is rare and visible on non-broadcast multiple access links (NBMA). It occurs when the technology does not support multicast packets. Thus, the link neighbours must be configured with unicast IP addresses for the hello packets. 
+ATTEMPT state is rare and visible on non-broadcast multiple access links (NBMA). It occurs when the technology does not support multicast packets. Thus, the link neighbours must be configured with unicast IP addresses for the hello packets.
 
-So, the first packets with an empty neighbour field are flooded with the default interval from Router 1 to Router 2.  
+So, the first packets with an empty neighbour field are flooded with the default interval from Router 1 to Router 2.
 
-![](/images/ospf-five-routers/hello-packet-1.resized.JPG)Picture 6 - First hello packet with empty neighbour field
+![](/images/ospf-five-routers/hello-packet-1.resized.JPG#small-medium)Picture 6 - First hello packet with empty neighbour field
 
 ![](/images/ospf-five-routers/hello-exchange-packets.png)Picture 7 - Hello packet between two routers with recorded adjacency process
