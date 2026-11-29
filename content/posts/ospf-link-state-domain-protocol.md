@@ -234,4 +234,6 @@ Router 2 received the hello packet with its own ID number. It proves to Router 2
 
 &#x20;![](/images/ospf-five-routers/hello-two-way.resized.jpg#small-medium)
 
+Picture 8 - Router 2 in 2-WAY state
+
 ![](/images/ospf-five-routers/hello-exchange-packets.png)Picture 7 - Hello packet between two routers with recorded adjacency process
