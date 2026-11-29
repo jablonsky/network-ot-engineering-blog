@@ -226,4 +226,6 @@ Router 2 has started sending hello packets and has not received packets from Rou
 
 Now Router 1 has just received a hello packet from Router 2, and recognised there is someone on the link. It revises its state to INIT. 
 
+![](/images/ospf-five-routers/hello-packet-2.jpg)
+
 ![](/images/ospf-five-routers/hello-exchange-packets.png)Picture 7 - Hello packet between two routers with recorded adjacency process
