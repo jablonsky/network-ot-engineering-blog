@@ -8,8 +8,6 @@ My engineering approach focuses on investigating these relationships through pra
 tags = [ "reliability", "engineering", "security" ]
 +++
 
-# Engineering Reliable and Secure Manufacturing Systems
-
 ## A multidisciplinary engineering perspective
 
 Manufacturing engineering has traditionally focused on product quality, mechanical design, process capability and production efficiency. These principles remain fundamental, but the increasing integration of digital technologies into manufacturing environments requires a broader engineering perspective.
