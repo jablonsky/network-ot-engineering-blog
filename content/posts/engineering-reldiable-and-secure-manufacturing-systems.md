@@ -27,6 +27,8 @@ My engineering interests increasingly focus on the relationship between four com
 
 I do not regard these as isolated engineering disciplines. Their integration represents an opportunity to develop more capable, resilient and secure manufacturing systems.
 
+![](/images/reliability-engineering/Reliable-and-Secure-Manufacturing-Systems.png#small)
+
 ## Evidence rather than assumptions
 
 Throughout my engineering career, I have developed a strong appreciation for practical experimentation and evidence-based decision-making.
