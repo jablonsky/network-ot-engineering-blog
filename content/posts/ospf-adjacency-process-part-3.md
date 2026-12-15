@@ -6,4 +6,6 @@ description = "OSPF Adjacency Process - Part 3 "
 
 # OSPF Adjacency Process
 
-This article is coming soon… 
+This article is coming soon…
+
+![](/images/ospf-five-routers/Robot-Artist_-Article-in-Progress.png#small-medium)
