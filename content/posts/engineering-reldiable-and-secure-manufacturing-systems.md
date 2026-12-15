@@ -27,7 +27,7 @@ My engineering interests increasingly focus on the relationship between four com
 
 I do not regard these as isolated engineering disciplines. Their integration represents an opportunity to develop more capable, resilient and secure manufacturing systems.
 
-![](/images/reliability-engineering/Reliable-and-Secure-Manufacturing-Systems.png#small)
+![](/images/reliability-engineering/Reliable-and-Secure-Manufacturing-Systems.png#small "Reliable, Secure Manufacturiing Cell")
 
 ## Evidence rather than assumptions
 
