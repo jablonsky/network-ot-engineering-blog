@@ -7,3 +7,4 @@ Modern manufacturing engineering extends beyond mechanical design and process ca
 My engineering approach focuses on investigating these relationships through practical experimentation, validated data and evidence-based decision-making, with the objective of developing reliable, capable and secure manufacturing systems."""
 +++
 
+![](/images/reliability-engineering/Reliable-and-Secure-Manufacturing-Systems.png)
