@@ -5,6 +5,7 @@ description = """
 Modern manufacturing engineering extends beyond mechanical design and process capability. It requires an integrated understanding of reliability, maintainability, industrial connectivity and cybersecurity.
 
 My engineering approach focuses on investigating these relationships through practical experimentation, validated data and evidence-based decision-making, with the objective of developing reliable, capable and secure manufacturing systems."""
+tags = [ "reliability", "engineering", "security" ]
 +++
 
 Engineering
