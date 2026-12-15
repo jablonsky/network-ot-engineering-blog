@@ -1,5 +1,5 @@
 +++
-title = "Engineering Reldiable and Secure Manufacturing Systems"
+title = "Engineering Reliable and Secure Manufacturing Systems"
 date = 2026-12-14T21:00:11.421Z
 description = """
 Modern manufacturing engineering extends beyond mechanical design and process capability. It requires an integrated understanding of reliability, maintainability, industrial connectivity and cybersecurity.
