@@ -5,3 +5,5 @@ description = "OSPF Adjacency Process - Part 3 "
 +++
 
 # OSPF Adjacency Process
+
+This article is coming soon… 
