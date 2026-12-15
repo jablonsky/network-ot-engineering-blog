@@ -8,4 +8,4 @@ description = "OSPF Adjacency Process - Part 3 "
 
 This article is coming soon…
 
-![](/images/ospf-five-routers/Robot-Artist_-Article-in-Progress.png#small-medium)
+![](/images/ospf-five-routers/Robot-Artist_-Article-in-Progress.png#small-medium "Article in progress!")
