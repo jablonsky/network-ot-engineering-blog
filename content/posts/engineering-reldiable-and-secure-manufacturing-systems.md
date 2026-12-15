@@ -10,4 +10,4 @@ tags = [ "reliability", "engineering", "security" ]
 
 Engineering
 
-![Engineering ](/images/reliability-engineering/Reliable-and-Secure-Manufacturing-Systems.png "Engineering Reliable and Secure Manufacturing Systems")
+![Engineering ](/images/reliability-engineering/Reliable-and-Secure-Manufacturing-Systems.png#medium "Engineering Reliable and Secure Manufacturing Systems")
