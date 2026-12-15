@@ -8,10 +8,6 @@ My engineering approach focuses on investigating these relationships through pra
 tags = [ "reliability", "engineering", "security" ]
 +++
 
-Engineering
-
-![Engineering ](/images/reliability-engineering/Reliable-and-Secure-Manufacturing-Systems.png#small "Engineering Reliable and Secure Manufacturing Systems")
-
 # Engineering Reliable and Secure Manufacturing Systems
 
 ## A multidisciplinary engineering perspective
